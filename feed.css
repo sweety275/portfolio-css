@@ -1,0 +1,49 @@
+ *{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+ }
+ 
+
+ body{
+
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbnO1iDSchI2SU2PWUBnUeIxUJ7WQ0Zc4RLUGU3pP3SeNjVoWn5nNxO7YQH_y8ByS-hVk&usqp=CAU);
+    background-size: cover;
+}
+
+#navbar{
+   background-color:cadetblue;
+   height: 60px;
+
+}
+
+h1{
+  display: inline;
+ }
+
+ label:hover{
+    background-color: grey;
+    transform: scaleX(1.5);
+
+ }
+
+ button:hover{
+    background-color: blue;
+    
+ }
+
+
+
+ footer {
+
+  background-color: cadetblue;
+  height: 50px;
+  margin-top: 168px;
+  text-align: center;
+}
+
+ 
+ img{
+    border-radius: 20px;
+    margin-left: 50px;
+ }
